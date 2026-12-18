@@ -1,0 +1,17 @@
+# Saídas do app e das avaliações (podem conter dados de exames)
+saida/
+
+# Caches do Ultralytics e do Python
+*.cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Pesos baixados automaticamente
+/yolo*.pt
+
+# Treinos novos ficam fora do git; o baseline do TCC (train6) continua versionado
+runs/detect/*
+!runs/detect/train6/
